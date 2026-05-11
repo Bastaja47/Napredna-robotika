@@ -1,0 +1,4 @@
+__pycache__/ 
+*.pyc 
+mujoco_env/ 
+pinocchio_env/ 
